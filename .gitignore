@@ -44,7 +44,6 @@ jspm_packages
 .node_repl_history
 
 # VScode workspace settings
-.vscode/
 static/dll.vendor.js
 dll
 .cache-loader
@@ -68,4 +67,4 @@ package-lock.json
 node-scripts/**/*.js
 /node-scripts/translations/__mocks__/sample.json
 
-.env
+config.bat
